@@ -1,0 +1,9 @@
+# MCP Session Bridge — Integration Notes
+> Explain-only notes by Suraj Singh about the third-party MCP Session Bridge
+> (T3raTech, Apache-2.0, https://github.com/t3ratech/mcp-session-bridge).
+> No upstream code is included. Covers the dual-transport architecture
+> (extension mode via native messaging vs standalone CDP browser) and safety
+> rules for MCP servers acting in authenticated browser sessions.
+- README: overview and safety rules
+- docs/ARCHITECTURE.md: components and trust boundaries
+- docs/CHECKLIST.md: pre-flight checklist
